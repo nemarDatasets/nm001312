@@ -1,3 +1,7 @@
+1.0.2 2026-12-06
+  - Set dataset_description.json Name to exact source title 'U-Limb' and restored all 18 Dataverse 10.7910/DVN/FU3QZ9 v4.0 creators in Authors.
+  - Distinguished source Dataverse creators, GigaScience article authors, and University of Pisa EEG/ECG/EMG subset contributors in README.md.
+
 1.0.1 2026-12-06
   - Updated *_eeg.json Manufacturer='EGI' and PowerLineFrequency=50 (Pisa, Italy), cleared MNE-BIDS Nyquist channel cutoffs to n/a.
   - Documented EGI event codes (BSL_, Open, Clos, Move, Blin, EMG_, Cal_, BAD_ACQ_SKIP, DIN*/DI*/D*) in events.json and derivatives/neuralreport/ in README.md.
