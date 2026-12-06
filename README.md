@@ -10,3 +10,6 @@ Raw BIDS BrainVision conversion of the University of Pisa (UP, Group A) EEG, ECG
 
 ## Ethics
 From Averta et al. (2021) (PMC8212873): "All participants gave written informed consent before the start of the experiment. Experiments performed at UP were approved by the Ethics Committee of the Area Vasta Nord-Ovest Toscana, Italy" (Table 1: Approval No. 1072-2016).
+
+## Derivatives
+- `derivatives/neuralreport/`: Sanitized single-file NeuralReport QC report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`) confirming 39/39 recordings (34.222 h at 500 Hz).

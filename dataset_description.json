@@ -1,7 +1,7 @@
 {
   "Name": "U-Limb: A multi-modal, multi-center database on arm motion control in healthy and post-stroke conditions (UP EEG/ECG/EMG cohort)",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "DatasetType": "raw",
   "License": "CC0-1.0",
   "Authors": [

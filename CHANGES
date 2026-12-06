@@ -1,2 +1,6 @@
+1.0.1 2026-12-06
+  - Updated *_eeg.json Manufacturer='EGI' and PowerLineFrequency=50 (Pisa, Italy), cleared MNE-BIDS Nyquist channel cutoffs to n/a.
+  - Documented EGI event codes (BSL_, Open, Clos, Move, Blin, EMG_, Cal_, BAD_ACQ_SKIP, DIN*/DI*/D*) in events.json and derivatives/neuralreport/ in README.md.
+
 1.0.0 2026-12-06
   - Initial BIDS release.

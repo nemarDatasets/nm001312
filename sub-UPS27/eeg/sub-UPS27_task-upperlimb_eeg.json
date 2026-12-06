@@ -1,7 +1,7 @@
 {
     "TaskName": "upperlimb",
-    "Manufacturer": "Brain Products",
-    "PowerLineFrequency": "n/a",
+    "Manufacturer": "EGI",
+    "PowerLineFrequency": 50,
     "SamplingFrequency": 500.0,
     "SoftwareFilters": "n/a",
     "RecordingDuration": 2981.656,
