@@ -1,0 +1,109 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Giuseppe Averta": {
+      "orcid": "0000-0003-1212-3465",
+      "affiliations": [
+        {
+          "name": "University of Pisa and Istituto Italiano di Tecnologia"
+        }
+      ]
+    },
+    "Federica Barontini": {
+      "orcid": "0000-0002-9088-3366",
+      "affiliations": [
+        {
+          "name": "University of Pisa and Istituto Italiano di Tecnologia"
+        }
+      ]
+    },
+    "Vincenzo Catrambone": {
+      "orcid": "0000-0001-9030-7601",
+      "affiliations": [
+        {
+          "name": "University of Pisa"
+        }
+      ]
+    },
+    "Sabine Haddad": {},
+    "Gionata Salvietti": {},
+    "Matteo Bianchi": {
+      "orcid": "0000-0003-4747-1697",
+      "affiliations": [
+        {
+          "name": "University of Pisa"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/FU3QZ9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1093/gigascience/giab043",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001312",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001312",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "U-Limb: A multi-modal, multi-center database on arm motion control in healthy and post-stroke conditions (UP EEG/ECG/EMG cohort)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "39.96 GB (80 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS-formatted conversion of the University of Pisa EEG, ECG and neck EMG subset of the U-Limb database on arm motion control. It contains 39 healthy participants recorded with 128-channel EGI HydroCel EEG, plus ECG and neck EMG, during an upper-limb task, for about 34 hours at 500 Hz. Kinematic data and the other centers' data from the original deposit are not included.",
+  "methods_description": "EEG was recorded with a 128-channel EGI HydroCel system at 500 Hz, together with neck EMG and ECG via a Polygraph Input Box. Original EGI .mff recordings were converted to BIDS BrainVision format with MNE-BIDS. Participants gave written informed consent, and the study was approved by the Ethics Committee of the Area Vasta Nord-Ovest Toscana.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "upper limb motion"
+    },
+    {
+      "term": "stroke"
+    },
+    {
+      "term": "motor control"
+    }
+  ],
+  "source_hash": "a70899f6778b764c84eb04c7c4e1023c0f80d288ce13ea39e8289e769685be9d"
+}
