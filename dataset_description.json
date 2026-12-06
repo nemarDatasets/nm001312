@@ -1,0 +1,36 @@
+{
+  "Name": "U-Limb: A multi-modal, multi-center database on arm motion control in healthy and post-stroke conditions (UP EEG/ECG/EMG cohort)",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Giuseppe Averta",
+    "Federica Barontini",
+    "Vincenzo Catrambone",
+    "Sabine Haddad",
+    "Gionata Salvietti",
+    "Matteo Bianchi"
+  ],
+  "HowToAcknowledge": "Please cite Averta et al. (2021) GigaScience (doi:10.1093/gigascience/giab043) and Harvard Dataverse doi:10.7910/DVN/FU3QZ9 (v4.0).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1093/gigascience/giab043"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.7910/DVN/FU3QZ9",
+      "DOI": "10.7910/DVN/FU3QZ9",
+      "Version": "4.0"
+    }
+  ],
+  "EthicsApprovals": [
+    "All participants gave written informed consent before the start of the experiment. Experiments performed at UP were approved by the Ethics Committee of the Area Vasta Nord-Ovest Toscana, Italy (Approval No. 1072-2016)."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "mne_bids",
+      "Version": "0.20.0",
+      "Description": "Converted EGI .mff EEG/ECG/EMG recordings from U-Limb UP (Group A) to BIDS BrainVision."
+    }
+  ]
+}
