@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "U-Limb: A multi-modal, multi-center database on arm motion control in healthy and post-stroke conditions (UP EEG/ECG/EMG cohort)",
-  "description": "This dataset is a BIDS BrainVision conversion of the University of Pisa (Group A) EEG, ECG, and neck EMG subset of the U-Limb database on arm motion control. It contains 39 recordings from healthy participants, totalling about 34 hours at 500 Hz. EEG was acquired with a 128-channel EGI HydroCel system, with neck EMG and ECG recorded through a Polygraph Input Box. Kinematic data and the other participating centers in the original U-Limb release are not included.",
-  "methods_description": "EEG was recorded with a 128-channel EGI HydroCel system at 500 Hz, together with neck EMG and ECG via a Polygraph Input Box. The original EGI .mff recordings were converted to BIDS BrainVision format with MNE-BIDS. Participants gave written informed consent, and the University of Pisa experiments were approved by the Ethics Committee of Area Vasta Nord-Ovest Toscana.",
+  "title": "U-Limb",
+  "description": "U-Limb is a BIDS conversion of the University of Pisa (Group A) EEG, ECG, and neck EMG subset of the multi-center U-Limb database of upper-limb movements. It contains 39 healthy participants recorded with 128-channel EGI HydroCel EEG at 500 Hz during an upper-limb task, totaling about 34 hours of data. Kinematic data and recordings from other centers are not included.",
+  "methods_description": "EEG was recorded with a 128-channel EGI HydroCel system at 500 Hz, together with neck EMG and ECG acquired through a Polygraph Input Box. The original EGI .mff recordings were converted to BIDS BrainVision format using MNE-BIDS. All participants gave written informed consent, and the study was approved by the Area Vasta Nord-Ovest Toscana Ethics Committee.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,6 +40,90 @@
           "name": "University of Pisa"
         }
       ]
+    },
+    "Sami Haddadin": {
+      "orcid": "0000-0001-7696-4955",
+      "affiliations": [
+        {
+          "name": "Chair of Robotics Science and Systems Intelligence, Munich School of Roboticsand Machine Intelligence, Technical University Munich (TUM) D-80797, Munich, Germany"
+        }
+      ]
+    },
+    "Giacomo Handjaras": {
+      "orcid": "0000-0001-5677-8434",
+      "affiliations": [
+        {
+          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca,Italy"
+        }
+      ]
+    },
+    "Jeremia P. O. Held": {},
+    "Tingli Hu": {},
+    "Eike Jakubowitz": {
+      "orcid": "0000-0002-3356-9207",
+      "affiliations": [
+        {
+          "name": "Laboratory for Biomechanics and Biomaterials (LBB), Department of Orthopaedic Surgery, Hannover Medical School, Hannover, Germany"
+        }
+      ]
+    },
+    "Christoph Kanzler": {
+      "orcid": "0000-0003-1214-8347",
+      "affiliations": [
+        {
+          "name": "Rehabilitation Engineering Laboratory, Institute of Robotics and Intelligent Systems, Department of Health Sciences and Technology, ETH Zurich, Switzerland"
+        }
+      ]
+    },
+    "Johannes Kühn": {
+      "orcid": "0000-0003-2537-9160",
+      "affiliations": [
+        {
+          "name": "Chair of Robotics Science and Systems Intelligence, Munich School of Roboticsand Machine Intelligence, Technical University Munich (TUM) D-80797, Munich, Germany"
+        }
+      ]
+    },
+    "Olivier Lambercy": {
+      "orcid": "0000-0002-0760-7054",
+      "affiliations": [
+        {
+          "name": "Rehabilitation Engineering Laboratory, Institute of Robotics and Intelligent Systems, Department of Health Sciences and Technology, ETH Zurich, Switzerland"
+        }
+      ]
+    },
+    "Andrea Leo": {
+      "orcid": "0000-0002-1948-6608",
+      "affiliations": [
+        {
+          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca,Italy"
+        }
+      ]
+    },
+    "Alina Obermeier": {},
+    "Emiliano Ricciardi": {
+      "orcid": "0000-0002-7178-9534",
+      "affiliations": [
+        {
+          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca,Italy"
+        }
+      ]
+    },
+    "Anne Schwarz": {},
+    "Gaetano Valenza": {
+      "orcid": "0000-0001-6574-1879",
+      "affiliations": [
+        {
+          "name": "University of Pisa"
+        }
+      ]
+    },
+    "Antonio Bicchi": {
+      "orcid": "0000-0001-8635-5571",
+      "affiliations": [
+        {
+          "name": "University of Pisa and Istituto Italiano di Tecnologia"
+        }
+      ]
     }
   },
   "keywords": [
@@ -57,15 +141,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
     },
     {
-      "term": "upper limb motion"
+      "term": "upper limb movement"
     },
     {
-      "term": "arm movement"
+      "term": "healthy participants"
     },
     {
-      "term": "Stroke",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+      "term": "neck EMG"
     }
   ],
   "related_identifiers": [
@@ -105,7 +187,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "c390365e8886b349d53d78c2f72cf0eba8bb7186782cbbcbe90963d6a7dc454e"
+  "source_hash": "550bab23109d957491cf6b71f652db453124f35a7ced8fd7e88b9076286a1985"
 }
