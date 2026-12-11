@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "U-Limb",
-  "description": "U-Limb is a BIDS conversion of the University of Pisa (Group A) EEG, ECG, and neck EMG subset of the multi-center U-Limb database of upper-limb movements. It contains 39 healthy participants recorded with 128-channel EGI HydroCel EEG at 500 Hz during an upper-limb task, totaling about 34 hours of data. Kinematic data and recordings from other centers are not included.",
+  "title": "U-Limb: University of Pisa raw EEG, ECG, and neck EMG subset",
+  "description": "BIDS BrainVision conversion of the University of Pisa (UP, Group A) raw EEG, ECG, and neck EMG subset from the Harvard Dataverse U-Limb release (10.7910/DVN/FU3QZ9, v4.0, CC0-1.0). It contains 39 healthy adult participants recorded with 128-channel EGI HydroCel EEG at 500 Hz alongside Polygraph Input Box neck EMG and ECG during upper-limb movements (34.222 hours total). Kinematic recordings and datasets from other U-Limb centers are not included.",
   "methods_description": "EEG was recorded with a 128-channel EGI HydroCel system at 500 Hz, together with neck EMG and ECG acquired through a Polygraph Input Box. The original EGI .mff recordings were converted to BIDS BrainVision format using MNE-BIDS. All participants gave written informed consent, and the study was approved by the Area Vasta Nord-Ovest Toscana Ethics Committee.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
@@ -31,21 +31,11 @@
         }
       ]
     },
-    "Sabine Haddad": {},
-    "Gionata Salvietti": {},
-    "Matteo Bianchi": {
-      "orcid": "0000-0003-4747-1697",
-      "affiliations": [
-        {
-          "name": "University of Pisa"
-        }
-      ]
-    },
     "Sami Haddadin": {
       "orcid": "0000-0001-7696-4955",
       "affiliations": [
         {
-          "name": "Chair of Robotics Science and Systems Intelligence, Munich School of Roboticsand Machine Intelligence, Technical University Munich (TUM) D-80797, Munich, Germany"
+          "name": "Technical University of Munich (TUM), Munich, Germany"
         }
       ]
     },
@@ -53,17 +43,29 @@
       "orcid": "0000-0001-5677-8434",
       "affiliations": [
         {
-          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca,Italy"
+          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca, Italy"
         }
       ]
     },
-    "Jeremia P. O. Held": {},
-    "Tingli Hu": {},
+    "Jeremia P. O. Held": {
+      "affiliations": [
+        {
+          "name": "University of Zurich and University Hospital Zurich, Zurich, Switzerland"
+        }
+      ]
+    },
+    "Tingli Hu": {
+      "affiliations": [
+        {
+          "name": "Technical University of Munich (TUM), Munich, Germany"
+        }
+      ]
+    },
     "Eike Jakubowitz": {
       "orcid": "0000-0002-3356-9207",
       "affiliations": [
         {
-          "name": "Laboratory for Biomechanics and Biomaterials (LBB), Department of Orthopaedic Surgery, Hannover Medical School, Hannover, Germany"
+          "name": "Laboratory for Biomechanics and Biomaterials (LBB), Hannover Medical School, Hannover, Germany"
         }
       ]
     },
@@ -71,7 +73,7 @@
       "orcid": "0000-0003-1214-8347",
       "affiliations": [
         {
-          "name": "Rehabilitation Engineering Laboratory, Institute of Robotics and Intelligent Systems, Department of Health Sciences and Technology, ETH Zurich, Switzerland"
+          "name": "Rehabilitation Engineering Laboratory, ETH Zurich, Switzerland"
         }
       ]
     },
@@ -79,7 +81,7 @@
       "orcid": "0000-0003-2537-9160",
       "affiliations": [
         {
-          "name": "Chair of Robotics Science and Systems Intelligence, Munich School of Roboticsand Machine Intelligence, Technical University Munich (TUM) D-80797, Munich, Germany"
+          "name": "Technical University of Munich (TUM), Munich, Germany"
         }
       ]
     },
@@ -87,7 +89,7 @@
       "orcid": "0000-0002-0760-7054",
       "affiliations": [
         {
-          "name": "Rehabilitation Engineering Laboratory, Institute of Robotics and Intelligent Systems, Department of Health Sciences and Technology, ETH Zurich, Switzerland"
+          "name": "Rehabilitation Engineering Laboratory, ETH Zurich, Switzerland"
         }
       ]
     },
@@ -95,20 +97,32 @@
       "orcid": "0000-0002-1948-6608",
       "affiliations": [
         {
-          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca,Italy"
+          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca, Italy"
         }
       ]
     },
-    "Alina Obermeier": {},
+    "Alina Obermeier": {
+      "affiliations": [
+        {
+          "name": "Laboratory for Biomechanics and Biomaterials (LBB), Hannover Medical School, Hannover, Germany"
+        }
+      ]
+    },
     "Emiliano Ricciardi": {
       "orcid": "0000-0002-7178-9534",
       "affiliations": [
         {
-          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca,Italy"
+          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca, Italy"
         }
       ]
     },
-    "Anne Schwarz": {},
+    "Anne Schwarz": {
+      "affiliations": [
+        {
+          "name": "University of Zurich and University Hospital Zurich, Zurich, Switzerland"
+        }
+      ]
+    },
     "Gaetano Valenza": {
       "orcid": "0000-0001-6574-1879",
       "affiliations": [
@@ -122,6 +136,14 @@
       "affiliations": [
         {
           "name": "University of Pisa and Istituto Italiano di Tecnologia"
+        }
+      ]
+    },
+    "Matteo Bianchi": {
+      "orcid": "0000-0003-4747-1697",
+      "affiliations": [
+        {
+          "name": "University of Pisa"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `U-Limb: A multi-modal, multi-center database on arm motion control in healthy and post-stroke conditions (UP EEG/ECG/EMG cohort)`.
+Automated signal quality and feasibility summary for `U-Limb: University of Pisa raw EEG, ECG, and neck EMG subset`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

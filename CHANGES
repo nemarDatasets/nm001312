@@ -1,3 +1,7 @@
+1.0.3 2026-12-11
+  - Describe the University of Pisa raw EEG, ECG, and neck EMG subset in Name, README.md, .nemar/metadata.json, and derivatives/neuralreport while citing Harvard Dataverse 'U-Limb' (10.7910/DVN/FU3QZ9, v4.0, CC0-1.0) separately as the upstream source title.
+  - List all 18 Harvard Dataverse v4.0 creators in exact release order in dataset_description.json Authors and .nemar/metadata.json, distinguish source creators, GigaScience article authors, and University of Pisa subset contributors in README.md, and add .gitattributes.
+
 1.0.2 2026-12-06
   - Set dataset_description.json Name to exact source title 'U-Limb' and restored all 18 Dataverse 10.7910/DVN/FU3QZ9 v4.0 creators in Authors.
   - Distinguished source Dataverse creators, GigaScience article authors, and University of Pisa EEG/ECG/EMG subset contributors in README.md.

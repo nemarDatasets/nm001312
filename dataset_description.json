@@ -1,7 +1,7 @@
 {
-  "Name": "U-Limb",
+  "Name": "U-Limb: University of Pisa raw EEG, ECG, and neck EMG subset",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "DatasetType": "raw",
   "License": "CC0-1.0",
   "Authors": [
@@ -24,7 +24,7 @@
     "Antonio Bicchi",
     "Matteo Bianchi"
   ],
-  "HowToAcknowledge": "Please cite Averta et al. (2021) GigaScience (doi:10.1093/gigascience/giab043) and Harvard Dataverse doi:10.7910/DVN/FU3QZ9 (v4.0).",
+  "HowToAcknowledge": "Please cite the Harvard Dataverse release 'U-Limb' (Version 4.0, CC0-1.0, https://doi.org/10.7910/DVN/FU3QZ9) and the companion article Averta et al. (2021), GigaScience (https://doi.org/10.1093/gigascience/giab043).",
   "ReferencesAndLinks": [
     "https://doi.org/10.1093/gigascience/giab043"
   ],
