@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "U-Limb: University of Pisa raw EEG, ECG, and neck EMG subset",
-  "description": "BIDS BrainVision conversion of the University of Pisa (UP, Group A) raw EEG, ECG, and neck EMG subset from the Harvard Dataverse U-Limb release (10.7910/DVN/FU3QZ9, v4.0, CC0-1.0). It contains 39 healthy adult participants recorded with 128-channel EGI HydroCel EEG at 500 Hz alongside Polygraph Input Box neck EMG and ECG during upper-limb movements (34.222 hours total). Kinematic recordings and datasets from other U-Limb centers are not included.",
-  "methods_description": "EEG was recorded with a 128-channel EGI HydroCel system at 500 Hz, together with neck EMG and ECG acquired through a Polygraph Input Box. The original EGI .mff recordings were converted to BIDS BrainVision format using MNE-BIDS. All participants gave written informed consent, and the study was approved by the Area Vasta Nord-Ovest Toscana Ethics Committee.",
+  "description": "This dataset is the University of Pisa (Group A) subset of the multi-center U-Limb database on arm motion control, converted to BIDS BrainVision format. It contains continuous recordings from 39 healthy adults: 128-channel EGI scalp EEG, ECG, and bilateral neck EMG. The recordings total about 34 hours at 500 Hz and include event markers from the upper-limb experimental protocol. Kinematic data, clinical tables, and data from the other participating centers are not included.",
+  "methods_description": "Recordings were acquired with a 128-channel EGI HydroCel Geodesic Sensor Net at 500 Hz. Bilateral neck EMG and ECG were recorded through a Polygraph Input Box. The original EGI .mff files were converted to BIDS BrainVision with MNE-BIDS, and the protocol and hardware event markers were retained.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,9 +50,10 @@
     "Jeremia P. O. Held": {
       "affiliations": [
         {
-          "name": "University of Zurich and University Hospital Zurich, Zurich, Switzerland"
+          "name": "Division of Vascular Neurology and Neurorehabilitation, Department of Neurology, University of Zurich, Frauenklinikstrasse 26, 8006 Zürich, Switzerland"
         }
-      ]
+      ],
+      "orcid": "0000-0001-5373-2000"
     },
     "Tingli Hu": {
       "affiliations": [
@@ -119,9 +120,10 @@
     "Anne Schwarz": {
       "affiliations": [
         {
-          "name": "University of Zurich and University Hospital Zurich, Zurich, Switzerland"
+          "name": "Division of Vascular Neurology and Neurorehabilitation, Department of Neurology, University of Zurich, Frauenklinikstrasse 26, 8006 Zürich, Switzerland"
         }
-      ]
+      ],
+      "orcid": "0000-0001-8943-5673"
     },
     "Gaetano Valenza": {
       "orcid": "0000-0001-6574-1879",
@@ -150,26 +152,25 @@
   },
   "keywords": [
     {
-      "term": "EEG"
-    },
-    {
-      "term": "Electromyography",
+      "term": "Electroencephalography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+      "term": "ECG"
     },
     {
-      "term": "upper limb movement"
+      "term": "EMG"
+    },
+    {
+      "term": "upper limb"
+    },
+    {
+      "term": "arm motion control"
     },
     {
       "term": "healthy participants"
-    },
-    {
-      "term": "neck EMG"
     }
   ],
   "related_identifiers": [
@@ -212,5 +213,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "550bab23109d957491cf6b71f652db453124f35a7ced8fd7e88b9076286a1985"
+  "source_hash": "9e2b8e70f82b278044c18f004f96a5e32e6764f0e7b3270f8dfa36d78d2b2cc1"
 }
