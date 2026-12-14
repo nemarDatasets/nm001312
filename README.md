@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001312-blue)](https://doi.org/10.82901/nemar.nm001312)
+
 # U-Limb: University of Pisa raw EEG, ECG, and neck EMG subset
 
 ## Overview
