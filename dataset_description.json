@@ -44,5 +44,6 @@
       "Version": "0.20.0",
       "Description": "Converted EGI .mff EEG/ECG/EMG recordings from U-Limb UP (Group A) to BIDS BrainVision."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001312"
 }
